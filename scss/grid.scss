@@ -6,6 +6,7 @@ body {
   $header-row-height: 13%;
   display: grid;
   grid-template-columns: 100% - $right-col-width $right-col-width;
+  grid-template-rows: auto 1fr;
   @media only screen and (max-width: $mobile-width) {
     display: flex;
     flex-direction: column;

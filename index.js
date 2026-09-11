@@ -32,7 +32,6 @@ const compiledResumeHTMLString = compiled({
   data: {
     phoneNumber: process.env.PHONE || '+33 6 ** ** ** **',
     email: process.env.EMAIL || 'f*********@******.fr',
-    address: process.env.ADDRESS || 'Highway to hell 0, Barcelona, Spain',
   },
 })
 

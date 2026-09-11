@@ -80,7 +80,7 @@ header {
   background-color: #09071d;
   justify-content: space-between;
   @media (min-width: $mobile-width) {
-    padding: 4px $pad;
+    padding: 16px $pad;
     // min-height: 150px;
   }
   &.line {
@@ -101,13 +101,13 @@ header {
   margin-right: 30px;
   height: 100%;
   width: auto;
-  transform: translateY(20%);
+  transform: translateY(9%);
   filter: drop-shadow(0px 0px 1px black);
   @media only screen and (max-width: $mobile-width) {
     display: none;
   }
   @media print {
-    transform: translateY(17%);
+    transform: translateY(9%);
   }
 }
 
@@ -118,7 +118,7 @@ header {
 
 main {
   section {
-    section {
+    article {
       $border-width: 1px;
       // Transparent border so that on focus, text don't shift
       border: $border-width solid transparent;
