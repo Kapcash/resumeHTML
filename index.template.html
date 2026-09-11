@@ -1,8 +1,8 @@
 <!DOCTYPE html>
-<html>
+<html lang="<%= lang %>">
 
 <head>
-  <title>Florent's resume</title>
+  <title><%= t("Florent's resume", 'CV de Florent') %></title>
   <link rel="stylesheet" type="text/css" href="./css/index.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -15,7 +15,7 @@
   <header class="row">
     <div>
       <h1>Florent Catiau-Tristant</h1>
-      <h2>Tech Lead - Vue Expert - Full Stack Developer</h2>
+      <h2><%= t('Tech Lead - Vue Expert - Full Stack Developer', 'Tech Lead - Expert Vue - Développeur Full Stack') %></h2>
 
       <% if (!private) { %>
       <div class="row">
@@ -39,48 +39,53 @@
     <!-- Experience -->
     
     <section>
-      <h2 class="underline red">Experiences</h2>
+      <h2 class="underline red"><%= t('Experiences', 'Expériences') %></h2>
 
       <article>
-        <h3>Caravelo<span> - Senior Frontend Engineer then <strong>Tech Lead</strong></span></h3>
-        <span class="grey lighter">May 2025 - Today | Barcelona</span>
-        <p>Architecture, implement and maintain a multi-tenant frontend application (no code duplication, extensibility, maintainability)
-          Built an AI-first backoffice application (owned by engineers, extended by non developers).
-          Responsible for architecturing, PoC, libraries and tools choices, prioritizing and supporting customer facing teams.
-        </p>
-        <span class="grey lighter">Technology used: Nuxt 4 / Typescript / Vitest / Playwright / Histoire / AWS</span>
+        <h3><%= t('Caravelo<span> - Senior Frontend Engineer then <strong>Tech Lead</strong></span>', 'Caravelo<span> - Ingénieur Frontend Senior puis <strong>Tech Lead</strong></span>') %></h3>
+        <span class="grey lighter"><%= t('May 2025 - Today | Barcelona', 'Mai 2025 - Aujourd\'hui | Barcelone') %></span>
+        <p><%= t(
+          'Architecture, implement and maintain a multi-tenant frontend application (no code duplication, extensibility, maintainability) Built an AI-first backoffice application (owned by engineers, extended by non developers). Responsible for architecturing, PoC, libraries and tools choices, prioritizing and supporting customer facing teams.',
+          'Conception, implémentation et maintenance d\'une application frontend multi-tenant (sans duplication de code, extensible, maintenable). Développement d\'une application de back-office orientée IA (developpée par des non-développeurs sous révision des ingénieurs). Responsable de l\'architecture, des PoC, du choix des librairies et outils, de la priorisation et du support aux équipes en contact avec les clients.'
+        ) %></p>
+        <span class="grey lighter"><%= t('Technology used: Nuxt 4 / Typescript / Vitest / Playwright / Histoire / AWS', 'Technologies utilisées : Nuxt 4 / Typescript / Vitest / Playwright / Histoire / AWS') %></span>
       </article>
 
       <article>
-        <h3>VeryChic<span> - Full stack Engineer then <strong>Tech Lead</strong></span></h3>
-        <span class="grey lighter">December 2020 - May 2025 | Barcelona</span>
-        <p>Develop AWS lambdas, website, java API. Mentoring & training the team. SEO optimization.
-          Handle PoC, documentation, code reviews, and architecture decisions. Helping to improve the team's productivity and delivery Scrum strategies.
-          Leading the full migration from Nuxt 2 to Nuxt 3.
-        </p>
-        <span class="grey lighter">Technology used: Nuxt / Node Typescript / Cypress / AWS / Java</span>
+        <h3><%= t('VeryChic<span> - Full stack Engineer then <strong>Tech Lead</strong></span>', 'VeryChic<span> - Ingénieur Full Stack puis <strong>Tech Lead</strong></span>') %></h3>
+        <span class="grey lighter"><%= t('December 2020 - May 2025 | Barcelona', 'Décembre 2020 - Mai 2025 | Barcelone') %></span>
+        <p><%= t(
+          'Develop AWS lambdas, website, java API. Mentoring & training the team. SEO optimization. Handle PoC, documentation, code reviews, and architecture decisions. Helping to improve the team\'s productivity and delivery Scrum strategies. Leading the full migration from Nuxt 2 to Nuxt 3.',
+          'Développement de lambdas AWS, du site web, d\'API Java. Mentorat et formation de l\'équipe. Optimisation SEO. Gestion des PoC, de la documentation, des revues de code et des décisions d\'architecture. Amélioration de la productivité de l\'équipe et des stratégies de livraison Scrum. Pilotage de la migration complète de Nuxt 2 vers Nuxt 3.'
+        ) %></p>
+        <span class="grey lighter"><%= t('Technology used: Nuxt / Node Typescript / Cypress / AWS / Java', 'Technologies utilisées : Nuxt / Node Typescript / Cypress / AWS / Java') %></span>
       </article>
 
       <article>
-        <h3>Veepee<span> - Full stack Engineer and Frontend Tech Lead</span></h3>
-        <span class="grey lighter">November 2019 - December 2020 | Barcelona / Paris</span>
-        <p>Working on an internal project about commercial supplier standardisation.
-          Setup Typescript, Jest unit testing, teaching javascript best practises, writing documentation.</p>
-        <span class="grey lighter">Technology used: Nuxt / Jest / Ruby on rails / Sidekiq / Docker</span>
+        <h3><%= t('Veepee<span> - Full stack Engineer and Frontend Tech Lead</span>', 'Veepee<span> - Ingénieur Full Stack et Tech Lead Frontend</span>') %></h3>
+        <span class="grey lighter"><%= t('November 2019 - December 2020 | Barcelona / Paris', 'Novembre 2019 - Décembre 2020 | Barcelone / Paris') %></span>
+        <p><%= t(
+          'Working on an internal project about commercial supplier standardisation. Setup Typescript, Jest unit testing, teaching javascript best practises, writing documentation.',
+          'Travail sur un projet interne de standardisation des fournisseurs commerciaux. Mise en place de Typescript, des tests unitaires Jest, transmission des bonnes pratiques JavaScript, rédaction de documentation.'
+        ) %></p>
+        <span class="grey lighter"><%= t('Technology used: Nuxt / Jest / Ruby on rails / Sidekiq / Docker', 'Technologies utilisées : Nuxt / Jest / Ruby on Rails / Sidekiq / Docker') %></span>
       </article>
 
       <article>
-        <h3>ASI<span> - Full stack Engineer</span></h3>
-        <span class="grey lighter">June 2017 - October 2019 | Rennes</span>
-        <p>Back-end dev for <i>Max</i>, a French neo-bank. Working on 15+ RESTful API micro-services, real-time events, and caching. Dealing with critical production issues with 100k users.</p>
-        <span class="grey lighter">Technology used: Angular / Node / Java Sprint Boot / Kibana / Apigee / Docker / MongoDB / Elastic Search</span>
+        <h3><%= t('ASI<span> - Full stack Engineer</span>', 'ASI<span> - Ingénieur Full Stack</span>') %></h3>
+        <span class="grey lighter"><%= t('June 2017 - October 2019 | Rennes', 'Juin 2017 - Octobre 2019 | Rennes') %></span>
+        <p><%= t(
+          'Back-end dev for <i>Max</i>, a French neo-bank. Working on 15+ RESTful API micro-services, real-time events, and caching. Dealing with critical production issues with 100k users.',
+          'Développeur back-end pour <i>Max</i>, une néo-banque française. Travail sur plus de 15 micro-services API RESTful, événements temps réel et cache. Gestion d\'incidents critiques en production avec 100k utilisateurs.'
+        ) %></p>
+        <span class="grey lighter"><%= t('Technology used: Angular / Node / Java Sprint Boot / Kibana / Apigee / Docker / MongoDB / Elastic Search', 'Technologies utilisées : Angular / Node / Java Spring Boot / Kibana / Apigee / Docker / MongoDB / Elastic Search') %></span>
       </article>
     </section>
 
     <!-- Projects -->
 
     <section>
-      <h2 class="underline red">My best projects (Open source)</h2>
+      <h2 class="underline red"><%= t('My best projects (Open source)', 'Mes meilleurs projets (Open source)') %></h2>
 
       <article>
         <div class="row">
@@ -89,10 +94,10 @@
             <li class="tag front">Vue 3</li>
           </ul>
         </div>
-        <p>
-          A browser extension (Firefox, Chrome) to switch between several bookmark bars.
-          Provides a little popup UI to create new bars and select others.
-        </p>
+        <p><%= t(
+          'A browser extension (Firefox, Chrome) to switch between several bookmark bars. Provides a little popup UI to create new bars and select others.',
+          'Une extension de navigateur (Firefox, Chrome) pour basculer entre plusieurs barres de favoris. Elle propose une petite interface popup pour créer de nouvelles barres et en sélectionner d\'autres.'
+        ) %></p>
       </article>
 
       <article>
@@ -102,33 +107,34 @@
             <li class="tag front">Vue 3</li>
           </ul>
         </div>
-        <p>
-          A Vue 3 composable library to generate headless calendars. It handles the dates generation, the calendar state and the events management.
-        </p>
+        <p><%= t(
+          'A Vue 3 composable library to generate headless calendars. It handles the dates generation, the calendar state and the events management.',
+          'Une librairie de composables Vue 3 pour générer des calendriers headless. Elle gère la génération des dates, l\'état du calendrier et la gestion des événements.'
+        ) %></p>
       </article>
     </section>
 
     <!-- Education -->
      
     <section>
-      <h2 class="underline red">Education</h2>
+      <h2 class="underline red"><%= t('Education', 'Formation') %></h2>
 
       <article>
         <span class="row">
-          <h3>Graduate Engineer School</h3>
-          <h4>at École Supérieur d’Ingénieurs de Rennes</h4>
+          <h3><%= t('Graduate Engineer School', 'École d\'ingénieur') %></h3>
+          <h4><%= t('at École Supérieur d’Ingénieurs de Rennes', 'à l\'École Supérieure d\'Ingénieurs de Rennes') %></h4>
         </span>
-        <span class="grey lighter">September 2015 - August 2018</span>
-        <p>Speciality in parallel programming, courses of Big Data, functional programming, testing, management.</p>
+        <span class="grey lighter"><%= t('September 2015 - August 2018', 'Septembre 2015 - Août 2018') %></span>
+        <p><%= t('Speciality in parallel programming, courses of Big Data, functional programming, testing, management.', 'Spécialité en programmation parallèle, cours de Big Data, programmation fonctionnelle, tests, management.') %></p>
       </article>
 
       <article>
         <span class="row">
-          <h3>2-years Technical Degree in IT</h3>
-          <h4>at IUT Informatique de Vannes</h4>
+          <h3><%= t('2-years Technical Degree in IT', 'DUT Informatique (Bac+2)') %></h3>
+          <h4><%= t('at IUT Informatique de Vannes', 'à l\'IUT Informatique de Vannes') %></h4>
         </span>
-        <span class="grey lighter">September 2013 - June 2015</span>
-        <p>Studied basics of programming, languages theory, mathematics and databases.</p>
+        <span class="grey lighter"><%= t('September 2013 - June 2015', 'Septembre 2013 - Juin 2015') %></span>
+        <p><%= t('Studied basics of programming, languages theory, mathematics and databases.', 'Étude des bases de la programmation, théorie des langages, mathématiques et bases de données.') %></p>
       </article>
     </section>
   </main>
@@ -167,7 +173,7 @@
 
       <div class="text-icon big">
         <img src="imgs/claude.webp" width="40" aria-hidden="true" alt="" />
-        <span>LLM (as a tool, not on autopilot)</span>
+        <span><%= t('LLM (as a tool, not on autopilot)', 'LLM (comme outil, pas en pilote automatique)') %></span>
       </div>
 
       <div class="text-icon big">
@@ -180,7 +186,7 @@
         <span>SQL</span>
       </div>
 
-      <p class="subtitle"><i>I also have experiences with</i></p>
+      <p class="subtitle"><i><%= t('I also have experiences with', 'J\'ai aussi de l\'expérience avec') %></i></p>
 
       <div class="text-icon big">
         <img src="imgs/docker.png" width="40" aria-hidden="true" alt="" />
@@ -201,16 +207,16 @@
     <!-- Languages -->
     
     <section id="languages">
-      <h2 class="underline">Languages</h2>
+      <h2 class="underline"><%= t('Languages', 'Langues') %></h2>
       <ul>
-        <li>French <span class="grey lighter">(Native)</span></li>
-        <li>Spanish <span class="grey lighter">(Professional level)</span></li>
-        <li>English <span class="grey lighter">(Professional level)</span></li>
+        <li><%= t('French', 'Français') %> <span class="grey lighter">(<%= t('Native', 'Langue maternelle') %>)</span></li>
+        <li><%= t('Spanish', 'Espagnol') %> <span class="grey lighter">(<%= t('Professional level', 'Niveau professionnel') %>)</span></li>
+        <li><%= t('English', 'Anglais') %> <span class="grey lighter">(<%= t('Professional level', 'Niveau professionnel') %>)</span></li>
       </ul>
     </section>
     
     <section id="links" class="column">
-      <h2 class="underline">Networking</h2>
+      <h2 class="underline"><%= t('Networking', 'Réseaux') %></h2>
       <a href="https://www.linkedin.com/in/florent-catiau-tristant" target="_blank" class="no-icon">
         <i class="fab fa-linkedin"></i>
         <span>LinkedIn: www.linkedin.com/in/florent-catiau-tristant</span>
@@ -226,27 +232,27 @@
     </section>
     
     <section id="referees">
-      <h2 class="underline">Referees</h2>
+      <h2 class="underline"><%= t('Referees', 'Références') %></h2>
       <ul>
         <li>
-          <span>Jose-Luis Vilar, CPTO at Caravelo</span>
+          <span><%= t('Jose-Luis Vilar, CPTO at Caravelo', 'Jose-Luis Vilar, CPTO chez Caravelo') %></span>
           <% if (!private) { %>
           <a href="mailto:jlv@caravelo.com"><i class="fa fa-envelope"></i></a>
           <% } %>
         </li>
         <li>
-          <span>Sergio Vico, CTO at VeryChic</span>
+          <span><%= t('Sergio Vico, CTO at VeryChic', 'Sergio Vico, CTO chez VeryChic') %></span>
           <% if (!private) { %>
           <a href="mailto:sergio.vico@verychic.com"><i class="fa fa-envelope"></i></a>
           <% } %>
         </li>
         <li>
-          <span>Xavier ROBERT, ex-technical expert at ASI</span>
+          <span><%= t('Xavier ROBERT, ex-technical expert at ASI', 'Xavier ROBERT, ex-expert technique chez ASI') %></span>
           <% if (!private) { %>
           <a href="mailto:xavier.robert972@gmail.com"><i class="fa fa-envelope"></i></a>
           <% } %>
         </li>
-        <li>Matthias RICHARD, ex-lead developer at Veepee</li>
+        <li><%= t('Matthias RICHARD, ex-lead developer at Veepee', 'Matthias RICHARD, ex-développeur principal chez Veepee') %></li>
       </ul>
     </section>
   </aside>

@@ -30,6 +30,16 @@ yarn build
 
 > Note: The folders imgs/ and css/ must be at the same level as `index.html` in order to be loaded correctly.
 
+## Languages
+
+`yarn build` generates both `index.html` (English) and `index.fr.html` (French).
+
+To build a single language manually:
+
+```bash
+node index.js --lang fr
+```
+
 ## Obfuscated data
 
 By default, the final html is obfuscated.

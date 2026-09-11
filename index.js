@@ -13,22 +13,33 @@ const argv = yargs(hideBin(process.argv))
     default: false,
     description: 'Disable private data obfuscation in the final build',
   })
+  .option('lang', {
+    alias: 'l',
+    type: 'string',
+    choices: ['en', 'fr'],
+    default: 'en',
+    description: 'Language of the generated resume',
+  })
   .example([
-    ['$0', 'Build the obfuscated resume'],
-    ['$0 -p', 'Build the entire resume for private usage'],
+    ['$0', 'Build the obfuscated English resume'],
+    ['$0 -p', 'Build the entire English resume for private usage'],
+    ['$0 -l fr', 'Build the obfuscated French resume'],
   ])
   .argv
 
 const FILE_INPUT = 'index.template.html'
-const FILE_OUTPUT = 'index.html'
 
-const { private } = argv
+const { private, lang } = argv
+const FILE_OUTPUT = lang === 'fr' ? 'index.fr.html' : 'index.html'
 
 const resumeHTMLString = fs.readFileSync(path.resolve(__dirname, FILE_INPUT), 'utf8')
 
 const compiled = _template(resumeHTMLString)
 const compiledResumeHTMLString = compiled({
   private,
+  lang,
+  // Returns the translation matching the current build language
+  t: (en, fr) => (lang === 'fr' ? fr : en),
   data: {
     phoneNumber: process.env.PHONE || '+33 6 ** ** ** **',
     email: process.env.EMAIL || 'f*********@******.fr',
