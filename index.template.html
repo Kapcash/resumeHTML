@@ -45,8 +45,8 @@
         <h3><%= t('Caravelo<span> - Senior Frontend Engineer then <strong>Tech Lead</strong></span>', 'Caravelo<span> - Ingénieur Frontend Senior puis <strong>Tech Lead</strong></span>') %></h3>
         <span class="grey lighter"><%= t('May 2025 - Today | Barcelona', 'Mai 2025 - Aujourd\'hui | Barcelone') %></span>
         <p><%= t(
-          'Architecture, implement and maintain a multi-tenant frontend application (no code duplication, extensibility, maintainability) Built an AI-first backoffice application (owned by engineers, extended by non developers). Responsible for architecturing, PoC, libraries and tools choices, prioritizing and supporting customer facing teams.',
-          'Conception, implémentation et maintenance d\'une application frontend multi-tenant (sans duplication de code, extensible, maintenable). Développement d\'une application de back-office orientée IA (developpée par des non-développeurs sous révision des ingénieurs). Responsable de l\'architecture, des PoC, du choix des librairies et outils, de la priorisation et du support aux équipes en contact avec les clients.'
+          'Architecture a multi-tenant frontend application (goal 0 code duplication). Introduced development guided by AI. Built an AI-first backoffice application (owned by engineers, extended by non developers). Responsible for architecturing, PoC, libraries and tools choices, prioritizing and supporting customer facing teams.',
+          'Architecture d\'une application frontend multi-tenant (objectif 0 duplication de code). Introduction du développement par IA. Développement d\'une application de back-office orientée IA (developpée par des non-développeurs sous révision des ingénieurs). Responsable de l\'architecture, des PoC, du choix des librairies et outils, de la priorisation et du support aux équipes en contact avec les clients.'
         ) %></p>
         <span class="grey lighter"><%= t('Technology used: Nuxt 4 / Typescript / Vitest / Playwright / Histoire / AWS', 'Technologies utilisées : Nuxt 4 / Typescript / Vitest / Playwright / Histoire / AWS') %></span>
       </article>
@@ -62,7 +62,7 @@
       </article>
 
       <article>
-        <h3><%= t('Veepee<span> - Full stack Engineer and Frontend Tech Lead</span>', 'Veepee<span> - Ingénieur Full Stack et Tech Lead Frontend</span>') %></h3>
+        <h3><%= t('Veepee<span> - Full stack Engineer and Frontend <strong>Tech Lead</strong></span>', 'Veepee<span> - Ingénieur Full Stack et <strong>Tech Lead</strong> Frontend</span>') %></h3>
         <span class="grey lighter"><%= t('November 2019 - December 2020 | Barcelona / Paris', 'Novembre 2019 - Décembre 2020 | Barcelone / Paris') %></span>
         <p><%= t(
           'Working on an internal project about commercial supplier standardisation. Setup Typescript, Jest unit testing, teaching javascript best practises, writing documentation.',
@@ -134,7 +134,6 @@
           <h4><%= t('at IUT Informatique de Vannes', 'à l\'IUT Informatique de Vannes') %></h4>
         </span>
         <span class="grey lighter"><%= t('September 2013 - June 2015', 'Septembre 2013 - Juin 2015') %></span>
-        <p><%= t('Studied basics of programming, languages theory, mathematics and databases.', 'Étude des bases de la programmation, théorie des langages, mathématiques et bases de données.') %></p>
       </article>
     </section>
   </main>
@@ -173,7 +172,7 @@
 
       <div class="text-icon big">
         <img src="imgs/claude.webp" width="40" aria-hidden="true" alt="" />
-        <span><%= t('LLM (as a tool, not on autopilot)', 'LLM (comme outil, pas en pilote automatique)') %></span>
+        <span><%= t('LLM', 'LLM') %></span>
       </div>
 
       <div class="text-icon big">
@@ -187,6 +186,11 @@
       </div>
 
       <p class="subtitle"><i><%= t('I also have experiences with', 'J\'ai aussi de l\'expérience avec') %></i></p>
+
+      <div class="text-icon big">
+        <img src="imgs/rails.png" width="40" aria-hidden="true" alt="" />
+        <span>Ruby On rails</span>
+      </div>
 
       <div class="text-icon big">
         <img src="imgs/docker.png" width="40" aria-hidden="true" alt="" />
@@ -210,8 +214,8 @@
       <h2 class="underline"><%= t('Languages', 'Langues') %></h2>
       <ul>
         <li><%= t('French', 'Français') %> <span class="grey lighter">(<%= t('Native', 'Langue maternelle') %>)</span></li>
-        <li><%= t('Spanish', 'Espagnol') %> <span class="grey lighter">(<%= t('Professional level', 'Niveau professionnel') %>)</span></li>
-        <li><%= t('English', 'Anglais') %> <span class="grey lighter">(<%= t('Professional level', 'Niveau professionnel') %>)</span></li>
+        <li><%= t('Spanish', 'Espagnol') %> <span class="grey lighter">(<%= t('Fluent', 'Courant') %>)</span></li>
+        <li><%= t('English', 'Anglais') %> <span class="grey lighter">(<%= t('Professional level', 'Professionnel') %>)</span></li>
       </ul>
     </section>
     
@@ -252,7 +256,7 @@
           <a href="mailto:xavier.robert972@gmail.com"><i class="fa fa-envelope"></i></a>
           <% } %>
         </li>
-        <li><%= t('Matthias RICHARD, ex-lead developer at Veepee', 'Matthias RICHARD, ex-développeur principal chez Veepee') %></li>
+        <li><%= t('Matthias RICHARD, ex-lead developer at Veepee', 'Matthias RICHARD, ex-lead tech chez Veepee') %></li>
       </ul>
     </section>
   </aside>

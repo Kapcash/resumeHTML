@@ -4,20 +4,31 @@
 @import 'titles';
 @import 'grid';
 
-// TODO Fix print margin so that it fits
+$a4-width: 21cm;
+$a4-height: 29.7cm;
+
+// Remove the browser's own print margins, so our $a4-height content isn't pushed onto a 2nd page
+@page {
+  size: $a4-width $a4-height;
+  margin: 0;
+}
 
 * {
   box-sizing: border-box;
+  // Force background colors/images to print (otherwise browsers skip them by default)
+  -webkit-print-color-adjust: exact !important;
+  print-color-adjust: exact !important;
 }
-
-$a4-width: 21cm;
-$a4-height: 29.7cm;
 
 html {
   background-color: #3f3f3f;
   font-family: $font-stack;
   font-optical-sizing: auto;
   font-size: $font-size;
+  // All spacing/fonts are rem-based, so shrinking this scales the whole layout down to fit on one printed page
+  @media print {
+    font-size: $font-size * 0.88;
+  }
 }
 
 body {
@@ -34,6 +45,7 @@ body {
     width: $a4-width;
     height: $a4-height;
     margin: 0;
+    overflow: hidden;
   }
 }
 
