@@ -84,26 +84,58 @@ a {
   }
 }
 
+$navy: #09071d;
+
+/* Shared section title, same in both columns */
+.section-title {
+  color: $primary-color;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  font-size: 1.05em;
+  padding-bottom: 2px;
+  border-bottom: 1px solid lighten($text-primary-color, 82%);
+  margin: $pad-half 0 math.div($marg, 2);
+  @media print {
+    margin: $marg * 1.5 0 math.div($marg, 2);
+  }
+}
+
 /* Header */
 header {
   position: relative;
   flex-basis: 0;
-  padding: $pad;
-  background-color: #09071d;
+  padding: 16px $pad;
+  background-color: $navy;
   justify-content: space-between;
-  @media (min-width: $mobile-width) {
-    padding: 16px $pad;
-    // min-height: 150px;
-  }
-  &.line {
-    margin: 5px 0;
-  }
-  > div > * {
-    color: $text-opposite-second-color;
-    letter-spacing: 1px;
+  .identity {
+    // Keep text clear of the photo on the right
+    padding-right: 140px;
   }
   h1 {
     color: $text-opposite-color;
+    letter-spacing: 2px;
+    margin-bottom: 0;
+  }
+  .title {
+    color: $second-color;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    margin: 2px 0 $marg;
+  }
+  .contacts {
+    column-gap: $pad-half;
+    row-gap: 0;
+    font-size: 0.85em;
+    color: $text-opposite-second-color;
+    .text-icon + .text-icon {
+      margin-left: 0;
+    }
+    i {
+      color: $second-color;
+    }
+    a:hover {
+      color: $text-opposite-color;
+    }
   }
 }
 
@@ -113,13 +145,11 @@ header {
   margin-right: 30px;
   height: 100%;
   width: auto;
+  // The arm rests on the green Impact block below
   transform: translateY(9%);
   filter: drop-shadow(0px 0px 1px black);
   @media only screen and (max-width: $mobile-width) {
     display: none;
-  }
-  @media print {
-    transform: translateY(9%);
   }
 }
 
@@ -128,111 +158,166 @@ header {
   background: adjust-color($primary-color, $alpha: -0.9);
 }
 
+/* Main column */
 main {
-  section {
-    article {
-      $border-width: 1px;
-      // Transparent border so that on focus, text don't shift
-      border: $border-width solid transparent;
-      border-radius: 6px;
-      padding: math.div($pad, 6) $pad-half;
-      margin-right: -$pad-half;
-      margin-left: -$pad-half;
-      @media print {
-        padding-top: 0;
-        padding-bottom: 0;
-      }
-      &:hover {
-        @include focus($border-width);
-      }
-    }
-    &:not(:first-of-type) h2 {
-      margin-top: $marg * 2;
-      @media print {
-        margin-top: $marg;
-      }
-    }
-  }
-}
-
-/* Technos */
-
-#technos {
-  background-color: $second-color;
-  padding-top: $pad;
-  padding-bottom: $pad;
-  padding-left: $pad;
-  margin-right: -$pad;
-  @media print {
-    padding-top: $pad-half;
-    padding-bottom: $pad-half;
-    padding-left: $pad-half;
-    border-radius: 0 0 0 10px;
-  }
-  @media (min-width: $mobile-width) {
-    padding-bottom: 0;
-    border-radius: 0 0 0 10px;
-  }
-  > * {
-    margin-top: $marg;
-    margin-bottom: 0;
-    &:last-child {
-      margin-bottom: $marg;
-    }
-  }
-  > .subtitle {
-    margin: $marg * 2 0;
-    font-size: 0.85em;
-    @media print {
-      margin: $marg 0;
-    }
-  }
-}
-
-/* Languages */
-#languages li {
-  font-weight: bold;
-}
-
-#links {
-  a {
-    margin: math.div($marg, 2) 2px;
-    color: $background-color;
-    .fab, .fas {
-      float: left;
-      font-size: $font-size * 2;
-      margin: 0 math.div($marg, 2);
-    }
-  }
-}
-
-  a {
+  article {
+    $border-width: 1px;
+    // Transparent border so that on focus, text don't shift
+    border: $border-width solid transparent;
+    border-radius: 6px;
+    padding: 2px $pad-half;
+    margin: 0 (-$pad-half);
     &:hover {
-      color: rgb(21, 43, 137);
+      @include focus($border-width);
     }
-  }
-
-#referees i {
-  color: $text-second-color;
-  &:hover {
-    color: $text-primary-color
+    & + article {
+      margin-top: 6px;
+    }
+    p {
+      margin: 2px 0 2px $marg;
+      line-height: 1.3;
+    }
   }
 }
 
-.tag {
-  border-radius: 5px;
-  background-color: rgb(119, 255, 119);
-  padding: 2px $pad-half;
-  margin: 0 5px;
-  font-size: small;
-
-  display: flex;
-  align-items: center;
-
-  &.front {
-    background-color: $second-color;
+#summary p {
+  margin: $pad-half 0 0;
+  padding: 2px 0 2px $pad-half;
+  border-left: 3px solid $primary-color;
+  font-size: 1.02em;
+  line-height: 1.45;
+  text-align: left;
+  color: lighten($text-primary-color, 20%);
+  strong {
+    color: $navy;
   }
-  &.back {
-    background-color: rgb(255, 172, 172);
+}
+
+.entry-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  column-gap: $marg;
+  h3 {
+    font-size: 1.1em;
+    margin: 0;
+  }
+  .role {
+    font-weight: normal;
+    &::before {
+      content: '· ';
+      color: $text-second-color;
+    }
+  }
+  .date {
+    color: $text-second-color;
+    font-size: 0.85em;
+    white-space: nowrap;
+  }
+}
+
+main ul.bullets {
+  list-style: disc;
+  margin: 2px 0 2px $marg;
+  padding-left: 1.1rem;
+  li {
+    margin: 2px 0;
+    line-height: 1.3;
+    &::marker {
+      color: $primary-color;
+    }
+  }
+}
+
+main .stack {
+  margin-left: $marg;
+  color: $text-second-color;
+  font-size: 0.82em;
+  font-weight: 300;
+}
+
+/* Sidebar */
+
+#impact {
+  background-color: $second-color;
+  padding: $pad-half $pad $pad-half $pad-half;
+  border-radius: 0 0 0 10px;
+  h2 {
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    font-size: 1.05em;
+    color: $navy;
+    // Clear the photo's arm resting on top of the block
+    margin: $pad-half 0 math.div($marg, 2);
+  }
+  .kpi {
+    margin-top: $marg;
+    strong {
+      display: block;
+      font-size: 1.45em;
+      line-height: 1.1;
+      color: $navy;
+    }
+    span {
+      display: block;
+      font-size: 0.82em;
+      line-height: 1.25;
+      color: lighten($text-primary-color, 25%);
+    }
+  }
+}
+
+#skills {
+  .skill {
+    display: flex;
+    align-items: flex-start;
+    gap: $marg;
+    margin-top: math.div($marg, 2);
+    > img, > i {
+      flex: 0 0 18px;
+      width: 18px;
+      height: 18px;
+      margin-top: 2px;
+      object-fit: contain;
+      text-align: center;
+      color: $navy;
+    }
+  }
+  h4 {
+    font-weight: bold;
+    font-size: 0.95em;
+  }
+  p {
+    margin: 0;
+    font-size: 0.85em;
+    line-height: 1.25;
+    color: lighten($text-primary-color, 20%);
+  }
+}
+
+#projects, #education {
+  li {
+    margin: math.div($marg, 2) 0;
+    line-height: 1.25;
+    span {
+      display: block;
+      font-size: 0.85em;
+      color: $text-second-color;
+    }
+  }
+}
+
+#languages ul {
+  display: flex;
+  flex-wrap: wrap;
+  column-gap: $marg * 1.5;
+}
+#languages li {
+  margin: 2px 0;
+  span {
+    color: $text-second-color;
+    font-weight: 300;
+    font-size: 0.9em;
   }
 }
