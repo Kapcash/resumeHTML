@@ -1,0 +1,75 @@
+# Florent's professional experience: knowledge base
+
+Single source of truth for tailoring the resume and answering application questions.
+Facts here come from Florent directly. Anything marked **(to confirm)** was assumed and never confirmed: ask before using it.
+
+## Profile
+
+- Based in **Rennes** (≈1h30 from Paris by train). Happy to go to Paris regularly.
+- 9+ years in production, full-stack, tech lead since VeryChic.
+- Languages: French (native), **Spanish (fluent, daily working language at Caravelo)**, English (professional: default written language at work, used with external partners at VeryChic and Caravelo).
+- Education: engineering degree (MSc), ESIR Rennes, 2015–2018; DUT Informatique, IUT de Vannes, 2013–2015.
+- Remote work: fully remote at Veepee (from Barcelona, team in Paris), hybrid at VeryChic and at Caravelo until Oct 2026, **fully remote at Caravelo since Oct 2026**. No issues with it. Habits: communicates a lot about what he does, stays present and participates in meetings, prefers a quick call over a long message.
+
+## Caravelo · Senior Frontend Engineer → Tech Lead · May 2025 – present
+
+- B2B products for airlines. Spanish is the daily working language.
+- **Zero backend work here.** Frontend + architecture + AI workflow + product.
+- **AI guardrails for a PM-built back-office:** designed the rules, specs, architecture and review process so PMs could vibe-code it. Picked React + Refine (new to him) because AI agents excel at it. In production after 6 weeks of effort vs. 6 months estimated; 6 months later it has more features than the 6-year-old tool it replaced.
+  - Internal name is `admin-console`: **never put it on the resume**.
+- **Multi-tenant Nuxt 4 platform:** zero per-tenant code duplication; tenant (airline) onboarding cut from 8 weeks to 2. 3 airlines live (not a strong metric: omit unless relevant).
+- **AI-native team workflow:** Devin and Claude, shared prompts, automated MR review and fixes, agent rules / skills / plugins, spec-driven development. Invited to present it to another company.
+- **SEO:** full SEO optimization of the customer product in under a week, implemented by AI and reviewed by him.
+- **Product partner:** weighs scope vs. value and cost with PMs, runs PoCs, picks libraries and tools, supports customer-facing teams.
+  - Example: pushed back on a costly weather-on-map feature for the MVP. Needs context: **oral only, not on the resume**.
+- Stack: TypeScript, Nuxt 4, React, Refine, Vitest, Playwright, Histoire, AWS, Devin, Claude Code.
+
+## VeryChic · Full-Stack Engineer → Tech Lead · Dec 2020 – May 2025
+
+- Consumer website: flash sales for luxury travel **(to confirm)**.
+- Led the full **Nuxt 2 → Nuxt 3 migration** of the customer-facing website; owned its SEO optimization.
+- **Real backend work:** AWS Lambdas (Node/TypeScript), REST APIs (Node, Java), OpenSearch-based search.
+- **Mobile:** Ionic app built on top of Nuxt.
+- Team lead: mentoring and training developers, PoCs, architecture decisions, code reviews, documentation, improved Scrum delivery.
+- Traffic: ~1,000 visits/day, peaks with every newsletter send. Small number: **don't use it for offers that value scale**.
+- Stack: Nuxt, Ionic, Node, TypeScript, Java, AWS Lambda, OpenSearch, Cypress.
+
+## Veepee · Full-Stack & Frontend Tech Lead · Nov 2019 – Dec 2020
+
+- **Internal supplier-standardization tool** (not flash sales, not customer-facing).
+- Introduced TypeScript and Jest testing; coached the team on JavaScript best practices.
+- Fully remote from Barcelona, team in Paris.
+- Stack: Nuxt, Jest, Ruby on Rails, Sidekiq, Docker.
+
+## ASI · Full-Stack Engineer · Jun 2017 – Oct 2019
+
+- Back-end engineer for **Max, the neobank of Crédit Mutuel Arkéa** (100k users).
+- 15+ REST micro-services, real-time events, caching, handled critical production incidents.
+- Worked on exposing the **regulatory PSD2 (DSP2) API**: knows the bank-connection / open-banking world a bit.
+- Stack: Java Spring Boot, Node, Angular, MongoDB, Elasticsearch, Apigee, Docker.
+
+## Observability and analytics (company not specified)
+
+Datadog (alerting, monitoring), Sentry, Microsoft Clarity, Google Tag Manager.
+Which job they belong to is **(to confirm)**: list them under skills only until then.
+
+## Side projects
+
+- **Bookmark Switcher**: browser extension (Vue 3) to switch between bookmark bar profiles, mostly for Firefox, which didn't support it natively. Built solo, for himself, **before AI could code**; became public, **~300 daily users**. Open source: https://github.com/Kapcash/bookmark-switcher · https://addons.mozilla.org/fr/firefox/addon/bookmark-switcher/. Lots of room for improvement, proud of it because real people use it.
+- **vue-use-calendar**: headless calendar composables for Vue 3. Low relevance, first thing to cut for space.
+
+## Views on AI (his own words, reuse freely)
+
+- AI moved his value from writing good code to designing good architectures. The code is written by AI; he spends his time on solving real problems, reviewing, and challenging product requests. He missed writing code at first, made his peace with it, and now enjoys building more complex solutions while keeping a scalable codebase.
+- Where agents fail: they don't build a long-term product vision or shape the code around it, they over-engineer, and the prompt still matters a lot: the engineer's knowledge is what makes them useful. Spec-driven development is good, but dangerous if nobody reads the specs.
+
+## Known gaps (don't claim these)
+
+- No LLM / AI feature shipped to end users: AI is used in the way of working only.
+- No consumer app at millions-of-users scale.
+- No React Native. Python, SQL analytics, dbt, data warehouses: unknown, ask.
+- No founder / freelance experience mentioned.
+
+## Applications log
+
+- **Joko** (Full-Stack Engineer, Dec 2026): branch `joko`. Answers written: "What makes Joko special", "How has AI changed the way you build software", side project, cover letter (e-commerce + fintech/PSD2 background, remote habits, Rennes, Spanish).
