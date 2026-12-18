@@ -22,17 +22,24 @@ Facts here come from Florent directly. Anything marked **(to confirm)** was assu
 - **SEO:** full SEO optimization of the customer product in under a week, implemented by AI and reviewed by him.
 - **Product partner:** weighs scope vs. value and cost with PMs, runs PoCs, picks libraries and tools, supports customer-facing teams.
   - Example: pushed back on a costly weather-on-map feature for the MVP. Needs context: **oral only, not on the resume**.
-- Stack: TypeScript, Nuxt 4, React, Refine, Vitest, Playwright, Histoire, AWS, Devin, Claude Code.
+- **Payments:** integrated PSPs (Spreedly, Adyen, others). Exact scope (frontend vs. config) **(to confirm)**.
+- **Infra:** infrastructure as code with **OpenTofu**, CI/CD on **GitLab CI**, monitoring and alerting with **Datadog**.
+- **Accessibility:** web accessibility on the websites (screen readers, keyboard navigation).
+- Stack: TypeScript, Nuxt 4, React, Refine, Vitest, Playwright, Histoire, AWS, OpenTofu, GitLab CI, Datadog, Devin, Claude Code.
 
 ## VeryChic · Full-Stack Engineer → Tech Lead · Dec 2020 – May 2025
 
 - Consumer website: flash sales for luxury travel **(to confirm)**.
 - Led the full **Nuxt 2 → Nuxt 3 migration** of the customer-facing website; owned its SEO optimization.
-- **Real backend work:** AWS Lambdas (Node/TypeScript), REST APIs (Node, Java), OpenSearch-based search.
+- **Real backend work:** AWS Lambdas (Node/TypeScript), REST APIs (Node, Java) behind **AWS API Gateway**, OpenSearch-based search.
+- **Infra:** infrastructure as code with **Terraform**, plus **CloudFormation** through the AWS CLI. CI/CD on **Bitbucket** pipelines and **AWS CodePipeline**. Occasional production debugging over SSH.
+- **GDPR in practice:** data anonymization, cookie consent and permissions management, newsletter unsubscription.
+- **Accessibility:** web accessibility on the customer website (screen readers, keyboard navigation).
+- **Sentry** for error monitoring.
 - **Mobile:** Ionic app built on top of Nuxt.
 - Team lead: mentoring and training developers, PoCs, architecture decisions, code reviews, documentation, improved Scrum delivery.
 - Traffic: ~1,000 visits/day, peaks with every newsletter send. Small number: **don't use it for offers that value scale**.
-- Stack: Nuxt, Ionic, Node, TypeScript, Java, AWS Lambda, OpenSearch, Cypress.
+- Stack: Nuxt, Ionic, Node, TypeScript, Java, AWS (Lambda, API Gateway, CodePipeline), Terraform, CloudFormation, OpenSearch, Sentry, Cypress.
 
 ## Veepee · Full-Stack & Frontend Tech Lead · Nov 2019 – Dec 2020
 
@@ -48,10 +55,12 @@ Facts here come from Florent directly. Anything marked **(to confirm)** was assu
 - Worked on exposing the **regulatory PSD2 (DSP2) API**: knows the bank-connection / open-banking world a bit.
 - Stack: Java Spring Boot, Node, Angular, MongoDB, Elasticsearch, Apigee, Docker.
 
-## Observability and analytics (company not specified)
+## Observability, analytics and other skills
 
-Datadog (alerting, monitoring), Sentry, Microsoft Clarity, Google Tag Manager.
-Which job they belong to is **(to confirm)**: list them under skills only until then.
+- Datadog (alerting, monitoring): Caravelo. Sentry: VeryChic.
+- Microsoft Clarity, Google Tag Manager: job **(to confirm)**, skills list only.
+- **OAuth / OIDC**: has implemented it; which job and which provider **(to confirm)**: skills list only until then.
+- React SSR: **none**. SSR, SSG and hydration are mastered through Nuxt (Vue); React only as a SPA (Refine).
 
 ## Side projects
 
@@ -69,7 +78,11 @@ Which job they belong to is **(to confirm)**: list them under skills only until 
 - No consumer app at millions-of-users scale.
 - No React Native. Python, SQL analytics, dbt, data warehouses: unknown, ask.
 - No founder / freelance experience mentioned.
+- No Next.js / React SSR (Nuxt SSR only). No Pulumi (OpenTofu / Terraform instead). No Keycloak mentioned.
+- No advanced Postgres administration (backup/restore, migrations under load): don't claim beyond queries.
+- No ISO 27001 certification. No maritime / logistics industry experience.
 
 ## Applications log
 
+- **Searoutes** (Senior Full-Stack Engineer, Web + Infrastructure, remote, Dec 2026): branch `searoutes`. Resume tailored towards browser-to-infra ownership: IaC, CI/CD, API gateway, payments, GDPR, accessibility, SEO, multi-tenant.
 - **Joko** (Full-Stack Engineer, Dec 2026): branch `joko`. Answers written: "What makes Joko special", "How has AI changed the way you build software", side project, cover letter (e-commerce + fintech/PSD2 background, remote habits, Rennes, Spanish).
