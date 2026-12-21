@@ -49,8 +49,8 @@
 
     <section id="summary">
       <p><%= t(
-        "<strong>Product-minded tech lead</strong> with 9+ years of full-stack experience. I question <strong>what is worth building</strong>, design the simplest architecture that delivers it, and ship it with <strong>AI agents running inside guardrails I design</strong>. I've shipped to production on Java Spring Boot, Ruby on Rails, Node, Angular, Vue and React: <strong>switching stacks has never been a blocker</strong>.",
-        "<strong>Tech lead orienté produit</strong>, plus de 9 ans d'expérience full stack. Je questionne <strong>ce qui vaut la peine d'être construit</strong>, je conçois l'architecture la plus simple qui y répond, et je livre avec des <strong>agents IA encadrés par des guardrails que je conçois</strong>. J'ai livré en production sur Java Spring Boot, Ruby on Rails, Node, Angular, Vue et React : <strong>changer de stack n'a jamais été un frein</strong>."
+        "<strong>Product-minded tech lead</strong> with 9+ years of full-stack experience, <strong>from the browser</strong> to <strong>REST APIs, event-driven micro-services</strong> and <strong>cloud infrastructure</strong>. I question <strong>what is worth building</strong>, design the simplest architecture that delivers it, and ship with <strong>AI agents inside guardrails I design</strong>. I've shipped to production on Java, Rails, Node, Angular, Vue and React: <strong>switching stacks has never been a blocker</strong>.",
+        "<strong>Tech lead orienté produit</strong>, plus de 9 ans d'expérience full stack, <strong>du navigateur</strong> aux <strong>API REST, micro-services événementiels</strong> et à l'<strong>infrastructure cloud</strong>. Je questionne <strong>ce qui mérite d'être construit</strong>, conçois l'architecture la plus simple qui y répond et livre avec des <strong>agents IA encadrés par des guardrails que je conçois</strong>. Livré en production sur Java, Rails, Node, Angular, Vue et React : <strong>changer de stack n'a jamais été un frein</strong>."
       ) %></p>
     </section>
 
@@ -66,27 +66,31 @@
         </div>
         <ul class="bullets">
           <li><%= t(
-            "<strong>AI guardrails for a PM-built product:</strong> designed the rules, specs, architecture and review process that let PMs vibe-code the new <i>admin-console</i> back-office. Picked React + Refine, new to me, because AI agents excel at it. In production after 6 weeks of effort vs. 6 months estimated; 6 months later it has more features than the 6-year-old tool it replaced.",
-            "<strong>Guardrails IA pour un produit construit par les PM :</strong> règles, specs, architecture et processus de revue permettant aux PM de développer en « vibe coding » le back-office <i>admin-console</i>, en React + Refine (nouveau pour moi, choisi car l'IA y excelle). En production après 6 semaines d'effort au lieu de 6 mois estimés ; 6 mois plus tard, plus de fonctionnalités que l'outil de 6 ans qu'il remplace."
+            "<strong>AI guardrails for a PM-built product:</strong> designed the rules, specs, architecture and review process that let PMs vibe-code the new back-office, in React + Refine (new to me, chosen because AI agents excel at it). In production after 6 weeks of effort vs. 6 months estimated; 6 months later it has more features than the 6-year-old tool it replaced.",
+            "<strong>Guardrails IA pour un produit construit par les PM :</strong> règles, specs, architecture et revue permettant aux PM de « vibe-coder » le back-office en React + Refine (nouveau pour moi, choisi car l'IA y excelle). En production en 6 semaines d'effort contre 6 mois estimés ; 6 mois après, plus complet que l'outil de 6 ans remplacé."
           ) %></li>
           <li><%= t(
-            "<strong>Multi-tenant architecture:</strong> Nuxt 4 platform with zero per-tenant code duplication; 3 airlines live, tenant onboarding cut from 8 weeks to 2.",
-            "<strong>Architecture multi-tenant :</strong> plateforme Nuxt 4 sans duplication de code par client ; 3 compagnies en production, intégration d'un client réduite de 8 à 2 semaines."
+            "<strong>Multi-tenant platform:</strong> Nuxt 4 with zero per-tenant code duplication; airline onboarding cut from 8 weeks to 2.",
+            "<strong>Plateforme multi-tenant :</strong> Nuxt 4 sans duplication de code par client ; intégration d'une compagnie de 8 à 2 semaines."
+          ) %></li>
+          <li><%= t(
+            "<strong>Payments:</strong> frontend PSP integration (Spreedly, Adyen), with tokenization, 3DS, payment notifications, iframes and PCI security in mind.",
+            "<strong>Paiement :</strong> intégration front des PSP (Spreedly, Adyen), avec tokenisation, 3DS, notifications, iframes et sécurité PCI en tête."
+          ) %></li>
+          <li><%= t(
+            "<strong>Infra and delivery:</strong> infrastructure as code with OpenTofu, CI/CD on GitLab CI, monitoring and alerting with Datadog.",
+            "<strong>Infra et delivery :</strong> infrastructure as code avec OpenTofu, CI/CD sur GitLab CI, monitoring et alerting avec Datadog."
           ) %></li>
           <li><%= t(
             "<strong>AI-native team workflow:</strong> Devin and Claude with shared prompts, automated MR review and fixes, agent rules, skills and plugins, spec-driven development. Invited to present it to another company.",
-            "<strong>Workflow d'équipe AI-native :</strong> Devin et Claude : prompts partagés, revue et correction auto des MR, règles, skills et plugins, Spec-Driven Development. Invité à le présenter à une autre entreprise."
+            "<strong>Workflow d'équipe AI-native :</strong> Devin et Claude, prompts partagés, revue et correction auto des MR, règles, skills et plugins, Spec-Driven Development. Invité à le présenter ailleurs."
           ) %></li>
           <li><%= t(
-            "<strong>Speed with human review:</strong> full SEO optimization of the customer product in under a week, implemented by AI and reviewed by me.",
-            "<strong>Rapidité et revue humaine :</strong> optimisation SEO complète du produit client en moins d'une semaine, implémentée par IA et relue par moi-même."
-          ) %></li>
-          <li><%= t(
-            "<strong>Product partner:</strong> I weigh scope against value and cost with PMs (e.g. pushed back on a costly weather-on-map feature for the MVP), run PoCs, pick libraries and tools, support customer-facing teams.",
-            "<strong>Partenaire produit :</strong> arbitrage valeur / coût avec les PM (ex. météo sur la carte, jugée trop coûteuse pour le MVP), PoC, choix des librairies et outils, support aux équipes client."
+            "<strong>Product partner:</strong> value/cost scoping with PMs, PoCs, tool choices.",
+            "<strong>Partenaire produit :</strong> arbitrage valeur/coût avec les PM, PoC, outils."
           ) %></li>
         </ul>
-        <div class="stack">TypeScript · Nuxt 4 · React · Refine · Vitest · Playwright · Histoire · AWS · Devin · Claude Code</div>
+        <div class="stack">TypeScript · Nuxt 4 · React · Refine · Playwright · AWS · OpenTofu · GitLab CI · Datadog · Claude Code</div>
       </article>
 
       <article>
@@ -96,19 +100,23 @@
         </div>
         <ul class="bullets">
           <li><%= t(
-            "<strong>Led the full Nuxt 2 → Nuxt 3 migration</strong> of the customer-facing website, and owned its SEO optimization.",
-            "<strong>Pilotage de la migration complète Nuxt 2 → Nuxt 3</strong> du site client, et responsable de son optimisation SEO."
+            "<strong>Backend and APIs:</strong> AWS Lambdas (Node/TypeScript) and REST APIs (Node, Java) behind AWS API Gateway, events with AWS EventBridge.",
+            "<strong>Back-end et API :</strong> lambdas AWS (Node/TypeScript) et API REST (Node, Java) derrière AWS API Gateway, événements avec AWS EventBridge."
           ) %></li>
           <li><%= t(
-            "<strong>Full-stack delivery:</strong> website, AWS Lambdas, Node/TypeScript services and Java APIs.",
-            "<strong>Livraison full stack :</strong> site web, lambdas AWS, services Node/TypeScript et API Java."
+            "<strong>Infra and delivery:</strong> infrastructure as code with Terraform and CloudFormation; CI/CD on Bitbucket and AWS CodePipeline.",
+            "<strong>Infra et delivery :</strong> infrastructure as code avec Terraform et CloudFormation ; CI/CD sur Bitbucket et AWS CodePipeline."
           ) %></li>
           <li><%= t(
-            "<strong>Team lead:</strong> mentored and trained developers; owned PoCs, architecture decisions, code reviews and documentation; improved the team's Scrum delivery.",
-            "<strong>Leadership :</strong> mentorat et formation des développeurs ; responsable des PoC, des décisions d'architecture, des revues de code et de la documentation ; amélioration de la livraison Scrum de l'équipe."
+            "<strong>Led the full Nuxt 2 → Nuxt 3 migration</strong> of the customer website; GDPR in practice (data anonymization, cookie consent, permissions).",
+            "<strong>Pilotage de la migration complète Nuxt 2 → Nuxt 3</strong> du site ; RGPD concret (anonymisation, consentement cookies, permissions)."
+          ) %></li>
+          <li><%= t(
+            "<strong>Team lead:</strong> mentored developers; owned PoCs, architecture decisions, code reviews and documentation.",
+            "<strong>Leadership :</strong> mentorat des développeurs ; responsable des PoC, des décisions d'architecture, des revues de code et de la documentation."
           ) %></li>
         </ul>
-        <div class="stack">Nuxt · Node · TypeScript · Java · AWS Lambda · Cypress</div>
+        <div class="stack">Node · TypeScript · Java · AWS (Lambda, API Gateway, EventBridge) · OpenSearch · Terraform · Nuxt · Sentry · Cypress</div>
       </article>
 
       <article>
@@ -117,8 +125,8 @@
           <span class="date"><%= t('Nov 2019 – Dec 2020', 'nov. 2019 – déc. 2020') %></span>
         </div>
         <p><%= t(
-          "Internal supplier-standardization tool: introduced TypeScript and Jest testing, and coached the team on JavaScript best practices.",
-          "Outil interne de standardisation des fournisseurs : mise en place de TypeScript et des tests Jest, transmission des bonnes pratiques JavaScript à l'équipe."
+          "Single entry point of a supplier data pipeline: cleaned and standardized raw data. Introduced TypeScript and Jest, coached the team.",
+          "Point d'entrée d'un pipeline de données fournisseurs : nettoyage et standardisation. TypeScript et Jest introduits, équipe coachée."
         ) %></p>
         <div class="stack">Nuxt · Jest · Ruby on Rails · Sidekiq · Docker</div>
       </article>
@@ -129,10 +137,10 @@
           <span class="date"><%= t('Jun 2017 – Oct 2019', 'juin 2017 – oct. 2019') %></span>
         </div>
         <p><%= t(
-          "Back-end engineer for <i>Max</i>, a French neobank with 100k users: 15+ REST micro-services, real-time events and caching, and handling critical production incidents.",
-          "Développeur back-end pour <i>Max</i>, néobanque française (100k utilisateurs) : plus de 15 micro-services REST, événements temps réel, cache, gestion d'incidents critiques en production."
+          "Back-end engineer for <i>Max</i>, a French neobank with 100k users: 15+ REST micro-services, real-time events (Kafka, RabbitMQ) and caching, the regulatory PSD2 open-banking API, and critical production incidents.",
+          "Back-end de <i>Max</i>, néobanque française (100k utilisateurs) : plus de 15 micro-services REST, événements temps réel (Kafka, RabbitMQ), cache, API réglementaire DSP2 (open banking), incidents critiques en production."
         ) %></p>
-        <div class="stack">Java Spring Boot · Node · Angular · MongoDB · Elasticsearch · Apigee · Docker</div>
+        <div class="stack">Java Spring Boot · Node · Angular · Kafka · RabbitMQ · MongoDB · Elasticsearch · Apigee · Docker</div>
       </article>
     </section>
   </main>
@@ -152,10 +160,6 @@
       <div class="kpi">
         <strong><%= t('8 → 2 wk', '8 → 2 sem.') %></strong>
         <span><%= t('to onboard a new airline tenant', 'pour intégrer une compagnie') %></span>
-      </div>
-      <div class="kpi">
-        <strong><%= t('< 1 week', '< 1 semaine') %></strong>
-        <span><%= t('full SEO overhaul, implemented by AI and reviewed by me', 'refonte SEO complète, faite par IA et relue') %></span>
       </div>
     </section>
 
@@ -194,10 +198,10 @@
       <div class="skill">
         <img src="imgs/nodejs.png" width="20" height="20" alt="" aria-hidden="true">
         <div>
-          <h4>Backend</h4>
+          <h4><%= t('Backend & APIs', 'Backend & API') %></h4>
           <p><%= t(
-            'Node.js, Spring Boot, Rails, REST micro-services, PostgreSQL, MongoDB, OpenSearch',
-            'Node.js, Spring Boot, Rails, micro-services REST, PostgreSQL, MongoDB, OpenSearch'
+            'Node.js, Spring Boot, Rails, REST micro-services, Kafka, RabbitMQ, API Gateway, Apigee, OAuth / OIDC, PostgreSQL, MongoDB, OpenSearch',
+            'Node.js, Spring Boot, Rails, micro-services REST, Kafka, RabbitMQ, API Gateway, Apigee, OAuth / OIDC, PostgreSQL, MongoDB, OpenSearch'
           ) %></p>
         </div>
       </div>
@@ -205,8 +209,8 @@
       <div class="skill">
         <img src="imgs/aws.png" width="20" height="20" alt="" aria-hidden="true">
         <div>
-          <h4><%= t('Cloud & tooling', 'Cloud & outils') %></h4>
-          <p>AWS (Lambda), Docker, GitLab</p>
+          <h4><%= t('Cloud, CI/CD & observability', 'Cloud, CI/CD & observabilité') %></h4>
+          <p>AWS (Lambda, API Gateway, EventBridge, CodePipeline), OpenTofu / Terraform, CloudFormation, Docker, GitLab CI, Datadog, Sentry</p>
         </div>
       </div>
 
@@ -230,10 +234,6 @@
         <li>
           <a href="https://addons.mozilla.org/fr/firefox/addon/bookmark-switcher/" target="_blank"><strong>Bookmark Switcher</strong></a>
           <span><%= t('Browser extension (Vue 3) to switch between bookmark bars', 'Extension navigateur (Vue 3) pour basculer entre barres de favoris') %></span>
-        </li>
-        <li>
-          <a href="https://github.com/Kapcash/vue-use-calendar" target="_blank"><strong>vue-use-calendar</strong></a>
-          <span><%= t('Headless calendar composables for Vue 3', 'Composables Vue 3 pour calendriers headless') %></span>
         </li>
       </ul>
     </section>

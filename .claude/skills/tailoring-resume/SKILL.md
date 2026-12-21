@@ -30,6 +30,8 @@ The facts live in `experience.md` (same folder), not in the resume. The resume i
 | Title order: Tech Lead first | "Tech Lead · Full-Stack Engineer · AI-native delivery" |
 | Flag every assumption in the reply, never silently | "(to confirm)" items in `experience.md` |
 | Check claims about the company's product before writing them | Read their site or help center, don't guess how the product works |
+| Don't say he "enjoys" dull work; say what he knows or finds interesting | Not "I enjoy cleaning data"; "I know what breaks downstream when data quality is a shortcut" |
+| Lead an application answer with his most concrete story, then tie it to the company | Veepee data-standardization entry point → Volteras' one normalised API |
 
 Application answers (cover letter, "why us"): English, informal, B2/C1, short, no fluff, no repetition across answers. Lead with something concrete about the product, then link it to his experience.
 

@@ -22,7 +22,7 @@ Facts here come from Florent directly. Anything marked **(to confirm)** was assu
 - **SEO:** full SEO optimization of the customer product in under a week, implemented by AI and reviewed by him.
 - **Product partner:** weighs scope vs. value and cost with PMs, runs PoCs, picks libraries and tools, supports customer-facing teams.
   - Example: pushed back on a costly weather-on-map feature for the MVP. Needs context: **oral only, not on the resume**.
-- **Payments:** integrated PSPs (Spreedly, Adyen, others). Exact scope (frontend vs. config) **(to confirm)**.
+- **Payments:** integrated PSPs (Spreedly, Adyen, others) on the **frontend**. Understands the global flow end to end: card tokenization, 3DS, payment notifications (webhooks), iframe rendering of the PSP fields, and PCI-compliant security. Not backend payment code.
 - **Infra:** infrastructure as code with **OpenTofu**, CI/CD on **GitLab CI**, monitoring and alerting with **Datadog**.
 - **Accessibility:** web accessibility on the websites (screen readers, keyboard navigation).
 - Stack: TypeScript, Nuxt 4, React, Refine, Vitest, Playwright, Histoire, AWS, OpenTofu, GitLab CI, Datadog, Devin, Claude Code.
@@ -31,7 +31,7 @@ Facts here come from Florent directly. Anything marked **(to confirm)** was assu
 
 - Consumer website: flash sales for luxury travel **(to confirm)**.
 - Led the full **Nuxt 2 → Nuxt 3 migration** of the customer-facing website; owned its SEO optimization.
-- **Real backend work:** AWS Lambdas (Node/TypeScript), REST APIs (Node, Java) behind **AWS API Gateway**, OpenSearch-based search.
+- **Real backend work:** AWS Lambdas (Node/TypeScript), REST APIs (Node, Java) behind **AWS API Gateway**, OpenSearch-based search, event-driven pieces with **AWS EventBridge**.
 - **Infra:** infrastructure as code with **Terraform**, plus **CloudFormation** through the AWS CLI. CI/CD on **Bitbucket** pipelines and **AWS CodePipeline**. Occasional production debugging over SSH.
 - **GDPR in practice:** data anonymization, cookie consent and permissions management, newsletter unsubscription.
 - **Accessibility:** web accessibility on the customer website (screen readers, keyboard navigation).
@@ -39,11 +39,11 @@ Facts here come from Florent directly. Anything marked **(to confirm)** was assu
 - **Mobile:** Ionic app built on top of Nuxt.
 - Team lead: mentoring and training developers, PoCs, architecture decisions, code reviews, documentation, improved Scrum delivery.
 - Traffic: ~1,000 visits/day, peaks with every newsletter send. Small number: **don't use it for offers that value scale**.
-- Stack: Nuxt, Ionic, Node, TypeScript, Java, AWS (Lambda, API Gateway, CodePipeline), Terraform, CloudFormation, OpenSearch, Sentry, Cypress.
+- Stack: Nuxt, Ionic, Node, TypeScript, Java, AWS (Lambda, API Gateway, EventBridge, CodePipeline), Terraform, CloudFormation, OpenSearch, Sentry, Cypress.
 
 ## Veepee · Full-Stack & Frontend Tech Lead · Nov 2019 – Dec 2020
 
-- **Internal supplier-standardization tool** (not flash sales, not customer-facing).
+- **Internal supplier-standardization tool** (not flash sales, not customer-facing): the **single entry point** of a data pipeline. It took raw, unsanitized data from clothing suppliers, sanitized and standardized it, and produced one unified data pipeline at the end. Without it the whole pipeline would have failed, because the supplier data was inconsistent and unreliable. Said as "we": exact personal share of the work **(to confirm)** if an offer needs it.
 - Introduced TypeScript and Jest testing; coached the team on JavaScript best practices.
 - Fully remote from Barcelona, team in Paris.
 - Stack: Nuxt, Jest, Ruby on Rails, Sidekiq, Docker.
@@ -51,9 +51,9 @@ Facts here come from Florent directly. Anything marked **(to confirm)** was assu
 ## ASI · Full-Stack Engineer · Jun 2017 – Oct 2019
 
 - Back-end engineer for **Max, the neobank of Crédit Mutuel Arkéa** (100k users).
-- 15+ REST micro-services, real-time events, caching, handled critical production incidents.
+- 15+ REST micro-services, real-time events with **Kafka and RabbitMQ**, caching, handled critical production incidents.
 - Worked on exposing the **regulatory PSD2 (DSP2) API**: knows the bank-connection / open-banking world a bit.
-- Stack: Java Spring Boot, Node, Angular, MongoDB, Elasticsearch, Apigee, Docker.
+- Stack: Java Spring Boot, Node, Angular, Kafka, RabbitMQ, MongoDB, Elasticsearch, Apigee, Docker.
 
 ## Observability, analytics and other skills
 
@@ -76,13 +76,18 @@ Facts here come from Florent directly. Anything marked **(to confirm)** was assu
 
 - No LLM / AI feature shipped to end users: AI is used in the way of working only.
 - No consumer app at millions-of-users scale.
-- No React Native. Python, SQL analytics, dbt, data warehouses: unknown, ask.
+- No React Native. SQL analytics, dbt, data warehouses: unknown, ask.
 - No founder / freelance experience mentioned.
 - No Next.js / React SSR (Nuxt SSR only). No Pulumi (OpenTofu / Terraform instead). No Keycloak mentioned.
 - No advanced Postgres administration (backup/restore, migrations under load): don't claim beyond queries.
 - No ISO 27001 certification. No maritime / logistics industry experience.
+- **Batch processing / data pipelines:** only the Veepee data-standardization entry point (see Veepee). Event streaming is covered (Kafka and RabbitMQ at ASI, EventBridge at VeryChic). Don't claim ETL tooling, batch scheduling or owning the downstream pipeline.
+- **Large data volumes / big data / data modelling at scale:** nothing confirmed (traffic at VeryChic was small, ASI had 100k users).
+- **Python:** none in his career, but willing to learn (say so in application answers, not on the resume). **Fleet / vehicle data / telematics / EV:** no experience.
+- **AI/ML integrated into a product:** none. "Building with AI" is true (AI-native delivery), "integrating AI/ML" is not.
 
 ## Applications log
 
 - **Searoutes** (Senior Full-Stack Engineer, Web + Infrastructure, remote, Dec 2026): branch `searoutes`. Resume tailored towards browser-to-infra ownership: IaC, CI/CD, API gateway, payments, GDPR, accessibility, SEO, multi-tenant.
+- **Volteras** (Senior Software Engineer, fully remote FR/UK, EV connected-vehicle data API platform, Dec 2026): branch `volteras`. Offer text read from the public WTTJ listing (the ATS URL is JS-rendered). Resume tailored towards APIs + AWS + IaC + CI/CD + Datadog + team lead/culture: VeryChic backend/infra bullets moved first, Caravelo infra bullet added, SEO bullet/KPI, weather-on-map and vue-use-calendar cut. Kafka, RabbitMQ and EventBridge added once confirmed; payment work described as frontend (tokenization, 3DS, iframe, PCI). Open gaps listed in **Known gaps** (big data, Python, telematics). Skills list carries "OAuth / OIDC" (provider still **to confirm**). Answer written: "Why do you want to join Volteras?" (angle: one API over 35+ OEMs + derived endpoints like real range / charging sessions, from volteras.com; PSD2 and Kafka/RabbitMQ at ASI; AWS + Terraform + Datadog; early senior voice, AI guardrails and review culture). Python gap left for the cover letter ("willing to learn"). Answer rewritten after Florent shared the Veepee data-standardization story (new lead, flatter tone: no "I enjoy").
 - **Joko** (Full-Stack Engineer, Dec 2026): branch `joko`. Answers written: "What makes Joko special", "How has AI changed the way you build software", side project, cover letter (e-commerce + fintech/PSD2 background, remote habits, Rennes, Spanish).
